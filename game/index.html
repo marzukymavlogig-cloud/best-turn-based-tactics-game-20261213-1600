@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall Command — turn-based squad tactics</title>
+<meta name="description" content="Lanternfall Command: turn-based squad tactics in a drowning harbour of lanterns. Five heroes, three missions, cover, high ground, grenades and overwatch. Plays offline from static files.">
+<style>
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: #07081c radial-gradient(1200px 700px at 50% 0%, #23204a 0%, #07081c 70%);
+    color: #f4ead8;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  main {
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 10px; padding: 14px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(1280px, 98vw);
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,180,84,0.35);
+    background: #0b1026;
+    cursor: pointer;
+  }
+  p.hint {
+    margin: 0; font-size: 13.5px; color: #b8a888; text-align: center;
+  }
+  p.hint b { color: #ffe9b0; font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="720" aria-label="Lanternfall Command game board"></canvas>
+  <p class="hint">
+    <b>Lanternfall Command</b> — click a mission, deploy the squad.
+    Move on teal tiles, <b>F</b> shoot, <b>2</b> ability, <b>3</b> overwatch,
+    <b>Space</b> end turn, <b>H</b> field manual, <b>M</b> mute.
+    Hover any enemy to preview the exact hit chance before you fire.
+  </p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
